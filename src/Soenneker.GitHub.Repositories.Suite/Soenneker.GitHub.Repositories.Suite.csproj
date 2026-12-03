@@ -46,16 +46,16 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.GitHub.Repositories.Discussions" Version="11.0.1767" />
-        <PackageReference Include="Soenneker.GitHub.Repositories.Issues" Version="11.0.1343" />
-        <PackageReference Include="Soenneker.GitHub.Repositories.Pages" Version="11.0.844" />
-        <PackageReference Include="Soenneker.GitHub.Repositories.PullRequests" Version="11.0.2145" />
-        <PackageReference Include="Soenneker.GitHub.Repositories.Readmes" Version="11.0.1205" />
-        <PackageReference Include="Soenneker.GitHub.Repositories.Releases" Version="11.0.1206" />
-        <PackageReference Include="Soenneker.GitHub.Repositories.Rulesets" Version="11.0.1817" />
-        <PackageReference Include="Soenneker.GitHub.Repositories.Secrets" Version="11.0.1306" />
-        <PackageReference Include="Soenneker.GitHub.Repositories.Security" Version="11.0.305" />
-        <PackageReference Include="Soenneker.GitHub.Repositories.Subscriptions" Version="11.0.497" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Discussions" Version="11.0.1768" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Issues" Version="11.0.1344" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Pages" Version="11.0.845" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.PullRequests" Version="11.0.2146" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Readmes" Version="11.0.1206" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Releases" Version="11.0.1207" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Rulesets" Version="11.0.1818" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Secrets" Version="11.0.1307" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Security" Version="11.0.306" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Subscriptions" Version="11.0.498" />
     </ItemGroup>
     <ItemGroup>
     </ItemGroup>
