@@ -46,15 +46,15 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.GitHub.Repositories.Discussions" Version="11.0.1776" />
-        <PackageReference Include="Soenneker.GitHub.Repositories.Issues" Version="11.0.1352" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Discussions" Version="11.0.1777" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Issues" Version="11.0.1353" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Pages" Version="11.0.851" />
         <PackageReference Include="Soenneker.GitHub.Repositories.PullRequests" Version="11.0.2154" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Readmes" Version="11.0.1212" />
-        <PackageReference Include="Soenneker.GitHub.Repositories.Releases" Version="11.0.1213" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Releases" Version="11.0.1214" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Rulesets" Version="11.0.1827" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Secrets" Version="11.0.1313" />
-        <PackageReference Include="Soenneker.GitHub.Repositories.Security" Version="11.0.313" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Security" Version="11.0.314" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Subscriptions" Version="11.0.504" />
     </ItemGroup>
     <ItemGroup>
