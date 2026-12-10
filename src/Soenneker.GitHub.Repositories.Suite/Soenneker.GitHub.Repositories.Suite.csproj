@@ -55,7 +55,7 @@
         <PackageReference Include="Soenneker.GitHub.Repositories.Rulesets" Version="11.0.1844" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Secrets" Version="11.0.1326" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Security" Version="11.0.326" />
-        <PackageReference Include="Soenneker.GitHub.Repositories.Subscriptions" Version="11.0.513" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Subscriptions" Version="11.0.514" />
     </ItemGroup>
     <ItemGroup>
     </ItemGroup>
