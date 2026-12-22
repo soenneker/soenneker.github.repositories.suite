@@ -51,7 +51,7 @@
         <PackageReference Include="Soenneker.GitHub.Repositories.Pages" Version="11.0.898" />
         <PackageReference Include="Soenneker.GitHub.Repositories.PullRequests" Version="11.0.2211" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Readmes" Version="11.0.1264" />
-        <PackageReference Include="Soenneker.GitHub.Repositories.Releases" Version="11.0.1274" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Releases" Version="11.0.1276" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Rulesets" Version="11.0.1902" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Secrets" Version="11.0.1364" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Security" Version="11.0.362" />
