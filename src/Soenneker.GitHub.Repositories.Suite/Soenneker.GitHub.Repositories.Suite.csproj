@@ -50,7 +50,7 @@
         <PackageReference Include="Soenneker.GitHub.Repositories.Issues" Version="11.0.1414" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Pages" Version="11.0.906" />
         <PackageReference Include="Soenneker.GitHub.Repositories.PullRequests" Version="11.0.2218" />
-        <PackageReference Include="Soenneker.GitHub.Repositories.Readmes" Version="11.0.1271" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Readmes" Version="11.0.1273" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Releases" Version="11.0.1283" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Rulesets" Version="11.0.1910" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Secrets" Version="11.0.1371" />
