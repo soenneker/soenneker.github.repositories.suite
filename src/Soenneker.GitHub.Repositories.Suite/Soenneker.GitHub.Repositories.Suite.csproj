@@ -46,7 +46,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.GitHub.Repositories.Discussions" Version="11.0.1867" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Discussions" Version="11.0.1868" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Issues" Version="11.0.1421" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Pages" Version="11.0.913" />
         <PackageReference Include="Soenneker.GitHub.Repositories.PullRequests" Version="11.0.2224" />
