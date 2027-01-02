@@ -53,7 +53,7 @@
         <PackageReference Include="Soenneker.GitHub.Repositories.Readmes" Version="11.0.1287" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Releases" Version="11.0.1302" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Rulesets" Version="11.0.1932" />
-        <PackageReference Include="Soenneker.GitHub.Repositories.Secrets" Version="11.0.1385" />
+        <PackageReference Include="Soenneker.GitHub.Repositories.Secrets" Version="11.0.1386" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Security" Version="11.0.385" />
         <PackageReference Include="Soenneker.GitHub.Repositories.Subscriptions" Version="11.0.567" />
     </ItemGroup>
